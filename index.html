@@ -1,6 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
+<html lang="en"><head><script src="https://apis.google.com/_/scs/abc-static/_/js/k=gapi.lb.en.smUXTMp7CeY.O/m=gapi_iframes/rt=j/sv=1/d=1/ed=1/rs=AHpOoo_-UMASGI-dbLvJPxfO6N46l3l46A/cb=gapi.loaded_0?le=scs" async=""></script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
     <title>MBBS 3rd YEAR HAQ [1st EDITION] — ENT QUESTIONS</title>
@@ -24,6 +23,42 @@
       color: var(--ink);
       font-family: Arial, Helvetica, sans-serif;
       -webkit-tap-highlight-color: transparent;
+    }
+
+    
+    /* Layer 1 Sheet Themes */
+    body.l1-paper { background: #e5e7eb; }
+    body.l1-paper .haq-paper { background: #ffffff; color: #000000; }
+    body.l1-paper .major-heading, body.l1-paper .sub-heading, body.l1-paper .tier-heading, body.l1-paper .haq-cover-main, body.l1-paper .q-line { color: #000000; }
+
+    body.l1-chatgpt { background: #000000; }
+    body.l1-chatgpt .utility-bar { background: rgba(18, 18, 20, 0.96); border-bottom-color: #2f2f2f; color: #f3f4f6; }
+    body.l1-chatgpt .u-stats { color: #f3f4f6; }
+    body.l1-chatgpt .u-btn { background: #1f2937; color: #f3f4f6; border-color: #374151; }
+    body.l1-chatgpt .u-btn.active { background: #2563eb; border-color: #3b82f6; }
+    body.l1-chatgpt .haq-paper { background: #121212; color: #f3f4f6; box-shadow: 0 4px 20px rgba(0,0,0,0.6); }
+    body.l1-chatgpt .major-heading, body.l1-chatgpt .sub-heading, body.l1-chatgpt .tier-heading, body.l1-chatgpt .haq-cover-main, body.l1-chatgpt .q-line { color: #f3f4f6; }
+    body.l1-chatgpt .haq-cover-by { color: #9ca3af; }
+    body.l1-chatgpt .q-line:hover { background: rgba(255,255,255,0.06); }
+
+    body.l1-sepia { background: #dfd3bc; }
+    body.l1-sepia .utility-bar { background: rgba(237, 227, 205, 0.96); border-bottom-color: #d4c3a3; color: #3b2f23; }
+    body.l1-sepia .haq-paper { background: #f6efe0; color: #3b2f23; }
+    body.l1-sepia .major-heading, body.l1-sepia .sub-heading, body.l1-sepia .tier-heading, body.l1-sepia .haq-cover-main, body.l1-sepia .q-line { color: #3b2f23; }
+    body.l1-sepia .haq-cover-by { color: #6b5842; }
+
+    body.l1-mint { background: #cde7d8; }
+    body.l1-mint .utility-bar { background: rgba(220, 240, 228, 0.96); border-bottom-color: #a7d7bc; color: #143326; }
+    body.l1-mint .haq-paper { background: #ebf5ef; color: #143326; }
+    body.l1-mint .major-heading, body.l1-mint .sub-heading, body.l1-mint .tier-heading, body.l1-mint .haq-cover-main, body.l1-mint .q-line { color: #143326; }
+    body.l1-mint .haq-cover-by { color: #2d5a45; }
+
+    .edit-img-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 8px;
     }
 
     /* Subtle Floating Utility Bar (minimal, clean) */
@@ -368,9 +403,9 @@
     }
     .studio-bar h3 { margin: 0; font-size: 15.5px; font-weight: 800; }
 
-    .ans-textarea {
+    .rich-editor {
       width: 100%;
-      min-height: 220px;
+      min-height: 240px;
       padding: 14px 16px;
       font-size: 16.5px;
       line-height: 1.6;
@@ -379,7 +414,33 @@
       background: var(--ms);
       border: 1.5px solid var(--mb);
       border-radius: 8px;
-      resize: vertical;
+      outline: none;
+      overflow-y: auto;
+    }
+    .rich-editor:focus { border-color: #2563eb; }
+    .rich-editor:empty::before {
+      content: attr(data-placeholder);
+      color: var(--mm);
+      pointer-events: none;
+    }
+    .rich-editor h1, .rich-editor h2, .rich-editor h3 { margin: 14px 0 6px 0; font-weight: 800; }
+    .rich-editor p { margin: 0 0 8px 0; }
+    .rich-editor ul, .rich-editor ol { margin: 4px 0 10px 0; padding-left: 22px; }
+    .rich-editor table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 15px; }
+    .rich-editor th, .rich-editor td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--mb); }
+    .inline-img-card { position: relative; }
+    .inline-del-btn {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      background: rgba(220, 38, 38, 0.92);
+      color: #ffffff;
+      border: none;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 800;
+      padding: 4px 9px;
+      cursor: pointer;
     }
     .ans-read {
       width: 100%;
@@ -582,17 +643,21 @@
     }
     .toast.show { display: block; }
   </style>
-</head>
-<body>
+<script src="https://apis.google.com/js/api.js?onload=__iframefcb775317" type="text/javascript" charset="UTF-8" gapi_processed="true"></script></head>
+<body class="l1-paper">
 
   <div class="utility-bar">
     <div class="utility-inner">
-      <div class="u-stats">Completed: <span id="doneCount">0</span> / <span id="totalCount">0</span></div>
+      <div class="u-stats">Completed: <span id="doneCount">0</span> / <span id="totalCount">305</span></div>
       <div class="u-actions">
         <button type="button" class="u-btn active" data-filter="all">All</button>
         <button type="button" class="u-btn" data-filter="pending">Pending</button>
-        <button type="button" class="u-btn" data-filter="done">Completed &#10003;</button>
+        <button type="button" class="u-btn" data-filter="done">Completed ✓</button>
         <button type="button" class="u-btn sync-btn" id="saveSelfHtmlBtn">Save File</button>
+        <button type="button" class="u-btn l1-theme-btn active" data-l1theme="l1-paper" data-l2theme="theme-paper">Paper</button>
+        <button type="button" class="u-btn l1-theme-btn" data-l1theme="l1-chatgpt" data-l2theme="theme-chatgpt">Dark</button>
+        <button type="button" class="u-btn l1-theme-btn" data-l1theme="l1-sepia" data-l2theme="theme-sepia">Sepia</button>
+        <button type="button" class="u-btn l1-theme-btn" data-l1theme="l1-mint" data-l2theme="theme-mint">Mint</button>
         <button type="button" class="u-btn sync-btn" id="openSyncBtn">Sync</button>
       </div>
     </div>
@@ -603,10 +668,10 @@
       <!-- Faint Graduation Cap + HAQs Watermark -->
       <div class="watermark-layer" aria-hidden="true">
         <svg width="260" height="190" viewBox="0 0 260 190" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M130 20L245 68L130 116L15 68L130 20Z" fill="#94a3b8"/>
-          <path d="M62 94V142C62 158 92 172 130 172C168 172 198 158 198 142V94L130 122L62 94Z" fill="#cbd5e1"/>
-          <rect x="228" y="72" width="6" height="58" fill="#94a3b8"/>
-          <circle cx="231" cy="134" r="7" fill="#94a3b8"/>
+          <path d="M130 20L245 68L130 116L15 68L130 20Z" fill="#94a3b8"></path>
+          <path d="M62 94V142C62 158 92 172 130 172C168 172 198 158 198 142V94L130 122L62 94Z" fill="#cbd5e1"></path>
+          <rect x="228" y="72" width="6" height="58" fill="#94a3b8"></rect>
+          <circle cx="231" cy="134" r="7" fill="#94a3b8"></circle>
         </svg>
         <div class="watermark-text">HAQs</div>
       </div>
@@ -618,31 +683,2471 @@
           <div class="haq-cover-sub">ENT QUESTIONS</div>
           <p class="haq-cover-by">~by Haji Ali • Tap any question to read/add notes &amp; images</p>
         </div>
-        <div id="haqRoot"></div>
+        <div id="haqRoot"><div class="major-heading">EAR</div><div class="sub-heading">Anatomy Of Ear</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="0">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Describe The Anatomy Of Tympanic Membrane. Draw Neat Labelled Diagram Of Tympanic Membrane.****</span>
+          </div>
+        
+          <div class="q-line " data-idx="1">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Describe The Anatomy Of Middle Ear.**** Surgical Anatomy Of Medial Wall Of Middle Ear. (Draw A Neat Labelled Diagram).</span>
+          </div>
+        <div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="2">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Write About Aditus Ad Antrum</span>
+          </div>
+        
+          <div class="q-line " data-idx="3">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Mention The Interatympanic Muscles And Its Functions.</span>
+          </div>
+        
+          <div class="q-line " data-idx="4">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Add A Note On Anatomy Of Membranous Labyrinth***.</span>
+          </div>
+        
+          <div class="q-line " data-idx="5">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Middle Ear Clefts And Its Contents</span>
+          </div>
+        
+          <div class="q-line " data-idx="6">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>5.</span>
+            </span>
+            <span class="q-text-span">Macewen's Triangle</span>
+          </div>
+        
+          <div class="q-line " data-idx="7">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>6.</span>
+            </span>
+            <span class="q-text-span">Enumerate The Mastoid Air Cell System.</span>
+          </div>
+        <div class="sub-heading">Peripheral Receptors &amp; Physiology Of Auditory &amp; Vestibular System</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="8">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Describe The Mechanism Of Hearing Or Physiology Of Hearing****.</span>
+          </div>
+        
+          <div class="q-line " data-idx="9">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">What Are The Theories Of Hearing.</span>
+          </div>
+        
+          <div class="q-line " data-idx="10">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Add A Note On Organ Of Corti***.</span>
+          </div>
+        
+          <div class="q-line " data-idx="11">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Middle Ear-Impedance Matching Mechanism/Transformer Mechanism.***</span>
+          </div>
+        <div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="12">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Cristae &amp; Maculae</span>
+          </div>
+        
+          <div class="q-line " data-idx="13">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Baranose Noise Box Masking.</span>
+          </div>
+        
+          <div class="q-line " data-idx="14">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Otolith</span>
+          </div>
+        <div class="sub-heading">Assessment Of Hearing</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="15">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Write About Tuning Fork Tests****. And Their Significance.</span>
+          </div>
+        
+          <div class="q-line " data-idx="16">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Add A Note On Pure Tone Audiometry.*** &amp; It's Uses</span>
+          </div>
+        <div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="17">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Absolute Bone Conduction Test</span>
+          </div>
+        
+          <div class="q-line " data-idx="18">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Webers Test**</span>
+          </div>
+        
+          <div class="q-line " data-idx="19">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Rinnes Test ****.</span>
+          </div>
+        
+          <div class="q-line " data-idx="20">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Gelles Test &amp; Bings Test.</span>
+          </div>
+        
+          <div class="q-line " data-idx="21">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>5.</span>
+            </span>
+            <span class="q-text-span">Add A Note On Impedence Audiometry****.</span>
+          </div>
+        
+          <div class="q-line " data-idx="22">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>6.</span>
+            </span>
+            <span class="q-text-span">Tympanometry****.</span>
+          </div>
+        
+          <div class="q-line " data-idx="23">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>7.</span>
+            </span>
+            <span class="q-text-span">Autoacoustic Emissions.</span>
+          </div>
+        
+          <div class="q-line " data-idx="24">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>8.</span>
+            </span>
+            <span class="q-text-span">Tympanograms.</span>
+          </div>
+        <div class="sub-heading">Hearing Loss</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="25">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Write About Classification Of Hearing Loss</span>
+          </div>
+        
+          <div class="q-line " data-idx="26">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Add A Note On Conductive Hearing Of And Its Management***</span>
+          </div>
+        
+          <div class="q-line " data-idx="27">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Add A Note On Tympanoplasty.****</span>
+          </div>
+        
+          <div class="q-line " data-idx="28">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Add A Note On Sensory Nering Neural Hearing Loss****.</span>
+          </div>
+        
+          <div class="q-line " data-idx="29">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>5.</span>
+            </span>
+            <span class="q-text-span">Add A Note On Presbycusis (Senile Deafness).***</span>
+          </div>
+        <div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="30">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Mention 6 Ototoxic Drugs.****</span>
+          </div>
+        
+          <div class="q-line " data-idx="31">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Write About Noise Induced Hearing Loss.</span>
+          </div>
+        
+          <div class="q-line " data-idx="32">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Define Impairment, Disability And Handicap.</span>
+          </div>
+        
+          <div class="q-line " data-idx="33">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Malingering***.</span>
+          </div>
+        <div class="sub-heading">Assessment Of Vestibular Function Tests</div><div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="34">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Fistula Test And Its Significance.***</span>
+          </div>
+        
+          <div class="q-line " data-idx="35">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Dix Hallpike Manuevre Or Positional Test.</span>
+          </div>
+        
+          <div class="q-line " data-idx="36">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Caloric Test And Its Significance.***</span>
+          </div>
+        
+          <div class="q-line " data-idx="37">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Henneberts Sign.</span>
+          </div>
+        
+          <div class="q-line " data-idx="38">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>5.</span>
+            </span>
+            <span class="q-text-span">Electronystagmography.</span>
+          </div>
+        <div class="sub-heading">Disorders Of Vestibular System</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="39">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Benign Paroxysmal Positional Vertigo &amp; It's Management****</span>
+          </div>
+        <div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="40">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Enumerate Vestibular Disorders</span>
+          </div>
+        
+          <div class="q-line " data-idx="41">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Write About Vestibular Neuronitis</span>
+          </div>
+        <div class="sub-heading">Diseases Of External Ear</div><div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="42">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Hematoma Of The Auricle.**</span>
+          </div>
+        
+          <div class="q-line " data-idx="43">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Foruncle.</span>
+          </div>
+        
+          <div class="q-line " data-idx="44">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Malignant Otitis Externa****</span>
+          </div>
+        
+          <div class="q-line " data-idx="45">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Otomycosis &amp; It's Management****.</span>
+          </div>
+        
+          <div class="q-line " data-idx="46">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>5.</span>
+            </span>
+            <span class="q-text-span">Foreign Body In The Ear*** &amp; It's Management</span>
+          </div>
+        
+          <div class="q-line " data-idx="47">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>6.</span>
+            </span>
+            <span class="q-text-span">Magotts In The Ear.</span>
+          </div>
+        
+          <div class="q-line " data-idx="48">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>7.</span>
+            </span>
+            <span class="q-text-span">Keratosis Obturans****.</span>
+          </div>
+        
+          <div class="q-line " data-idx="49">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>8.</span>
+            </span>
+            <span class="q-text-span">Traumatic Rupture Of The Tympanic Membrane</span>
+          </div>
+        
+          <div class="q-line " data-idx="50">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>9.</span>
+            </span>
+            <span class="q-text-span">Cerumen (Wax) - Management***</span>
+          </div>
+        
+          <div class="q-line " data-idx="51">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>10.</span>
+            </span>
+            <span class="q-text-span">Tympanosclerosis**.</span>
+          </div>
+        <div class="sub-heading">Disorders Of Middle Ear</div><div class="tier-heading">LAQs</div>
+          <div class="q-line " data-idx="52">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Describe Acute Suppurative Otitis Media [ASOM]**** Under Etiology, Routes Of Infection &amp; Predisposing Factors, Pathology, Clinical Features &amp; Diagnosis, Treatment. (3+3+3+3+3)</span>
+          </div>
+        
+          <div class="q-line " data-idx="53">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Describe Serious Otitis Media*** Under Etiology, Pathogenesis, Clinical Features, Hearing Test Done, Treatment.</span>
+          </div>
+        <div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="54">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Glue Ear - Management</span>
+          </div>
+        <div class="sub-heading">Cholesteatoma And CSOM</div><div class="tier-heading">LAQs</div>
+          <div class="q-line " data-idx="55">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Chronic Suppurative Otitis Media**** (Tubotympanic Type) — Etiology, Pathophysiology, Clinical Features, Investigation And Treatment (Management)</span>
+          </div>
+        
+          <div class="q-line " data-idx="56">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Atticoantral Type CSOM******* — Etiology, Pathophysiology, Symptoms &amp; Signs, Investigation And Treatment (Management)</span>
+          </div>
+        <div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="57">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">What Is Cholesteatoma. Mention In Brief About Theories Of Its Formation.</span>
+          </div>
+        
+          <div class="q-line " data-idx="58">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Cholesteotoma Classification.</span>
+          </div>
+        
+          <div class="q-line " data-idx="59">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Add A Note On Tubercular Otitis Media And Its Management.***</span>
+          </div>
+        <div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="60">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Perforation In Pars Tensa (Types And Clinical Significance).</span>
+          </div>
+        <div class="sub-heading">Complications Of Otitis Media</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="61">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Classify The Complications Of Supportive Otitis Media.</span>
+          </div>
+        
+          <div class="q-line " data-idx="62">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Write About Acute Mastoiditis*** - Etiology, Clinical Features And Management.</span>
+          </div>
+        
+          <div class="q-line " data-idx="63">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">LATERAL SINUS THROMBOPHLEBITIS***</span>
+          </div>
+        <div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="64">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Write About BEZOLDS ABSCESS***</span>
+          </div>
+        
+          <div class="q-line " data-idx="65">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">PETROSITIS***</span>
+          </div>
+        
+          <div class="q-line " data-idx="66">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">GRADENIGO'S SYNDROME***</span>
+          </div>
+        
+          <div class="q-line " data-idx="67">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Otogenic Brain Abscess.</span>
+          </div>
+        <div class="sub-heading">Otosclerosis</div><div class="tier-heading">LAQ/SAQs</div>
+          <div class="q-line " data-idx="68">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Describe OTOSCLEROSIS (otospongioses)******* — Etiology, Types, Pathophysiology, Symptoms And Signs, Differential Diagnosis &amp; Investigations, Treatment.</span>
+          </div>
+        <div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="69">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Stapdial Otosclerosis - Define, Signs And Symptoms.</span>
+          </div>
+        
+          <div class="q-line " data-idx="70">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Paracussis Willisi</span>
+          </div>
+        
+          <div class="q-line " data-idx="71">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Schwartz Sign***.</span>
+          </div>
+        
+          <div class="q-line " data-idx="72">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Carharts Notch****.</span>
+          </div>
+        <div class="sub-heading">Facial Nerve And It's Disorder</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="73">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Write About The Course Of Facial Nerve.</span>
+          </div>
+        
+          <div class="q-line " data-idx="74">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Describe The Etiology, Clinical Feature, Diagnosis And Treatment Of Bell's Palsy****</span>
+          </div>
+        
+          <div class="q-line " data-idx="75">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Electro Diagnostic Tests For Facial Nerve Palsy***.</span>
+          </div>
+        <div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="76">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Ramsay Hunt Syndrome*** (Herpes Zoster Oticus)</span>
+          </div>
+        
+          <div class="q-line " data-idx="77">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Crocodile Tears</span>
+          </div>
+        
+          <div class="q-line " data-idx="78">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Freys Syndrome**</span>
+          </div>
+        
+          <div class="q-line " data-idx="79">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Schirmers Test</span>
+          </div>
+        
+          <div class="q-line " data-idx="80">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>5.</span>
+            </span>
+            <span class="q-text-span">Topodiagnostic Test For Facial Nerve***.</span>
+          </div>
+        <div class="sub-heading">Meniere's Disease</div><div class="tier-heading">LAQ/SAQs</div>
+          <div class="q-line " data-idx="81">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Describe MENIERE's******* Disease — Etiology, Clinical Features, Investigations, Diagnosis And Treatment, Acute Attack vs Chronic Phase. (3+3+3+3+3)</span>
+          </div>
+        <div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="82">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Lermoyez Syndrome.</span>
+          </div>
+        
+          <div class="q-line " data-idx="83">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">How Will You Treat Acute Attack Of Meniere's Disease.</span>
+          </div>
+        <div class="sub-heading">Tumors Of External, Middle, Inner Ear</div><div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="84">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Preauricular Sinus.</span>
+          </div>
+        
+          <div class="q-line " data-idx="85">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Exostosis In EAC.</span>
+          </div>
+        
+          <div class="q-line " data-idx="86">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Glomus Tumor****</span>
+          </div>
+        
+          <div class="q-line " data-idx="87">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Vestibular Schwannoma - C/F</span>
+          </div>
+        
+          <div class="q-line " data-idx="88">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>5.</span>
+            </span>
+            <span class="q-text-span">Hitselberger's Sign</span>
+          </div>
+        
+          <div class="q-line " data-idx="89">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>6.</span>
+            </span>
+            <span class="q-text-span">Describe In Brief About Acoustic Neuroma</span>
+          </div>
+        <div class="sub-heading">The Deaf Child</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="90">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Evaluation Of A Deaf Child.</span>
+          </div>
+        
+          <div class="q-line " data-idx="91">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Universal Neonatal Hearing Screening</span>
+          </div>
+        <div class="sub-heading">Rehabilitation Of Hearing Impaired</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="92">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Write About The Types Of Hearing Aids.</span>
+          </div>
+        
+          <div class="q-line " data-idx="93">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Write In Brief About Baha**** (Bone Anchord Hearing Aid)</span>
+          </div>
+        
+          <div class="q-line " data-idx="94">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Write Short Note On Cochlear Implants****.</span>
+          </div>
+        <div class="sub-heading">Otalgia (Earache) &amp; Tinnitus</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="95">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Mention The Causes Of Otalgia***</span>
+          </div>
+        
+          <div class="q-line " data-idx="96">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Write Three Causes Of Referred Otalgia.****</span>
+          </div>
+        
+          <div class="q-line " data-idx="97">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3 (num. 2).</span>
+            </span>
+            <span class="q-text-span">Add A Note On Tinnitus - Define, Types And Causes</span>
+          </div>
+        <div class="major-heading">NOSE &amp; PNS</div><div class="sub-heading">Anatomy Of Nose</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="98">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Anatomy Of Lateral Wall Of Nasal Cavity Or Nose. (With A Neat Labelled Diagram***)</span>
+          </div>
+        
+          <div class="q-line " data-idx="99">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Write About Blood Supply Of Nose**.</span>
+          </div>
+        
+          <div class="q-line " data-idx="100">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Describe Briefly About Osteomeatal Complex****. (3/5 marks)</span>
+          </div>
+        <div class="sub-heading">Physiology Of Nose</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="101">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Add A Note On Mucociliary Transport Mechanism Of Nose***</span>
+          </div>
+        
+          <div class="q-line " data-idx="102">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Write About Physiology Of Olfaction.***</span>
+          </div>
+        <div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="103">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Functions Of The Nasal Cavity And Pns***.</span>
+          </div>
+        
+          <div class="q-line " data-idx="104">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Mucociliary Mechanism***</span>
+          </div>
+        
+          <div class="q-line " data-idx="105">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Anosmia.</span>
+          </div>
+        <div class="sub-heading">Diseases Of External Nose And Nasal Vestibule</div><div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="106">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Rhinophyma***</span>
+          </div>
+        
+          <div class="q-line " data-idx="107">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Treatment Of Saddle Nose**.</span>
+          </div>
+        
+          <div class="q-line " data-idx="108">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Nasal Foruncle Or Boil***</span>
+          </div>
+        <div class="sub-heading">Nasal Septum And Its Diseases</div><div class="tier-heading">LAQs</div>
+          <div class="q-line " data-idx="109">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Deviated Nasal Septum**** — Etiology, Types, Clinical Features, Management***.</span>
+          </div>
+        <div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="110">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Anatomy Of Nasal Septum.</span>
+          </div>
+        
+          <div class="q-line " data-idx="111">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Septal Perforation*** - Etiology, Clinical Features And Management.</span>
+          </div>
+        
+          <div class="q-line " data-idx="112">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Write Briefly On Septal Hematoma****.</span>
+          </div>
+        
+          <div class="q-line " data-idx="113">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Nasal Septal Abscess*** - Causes &amp; Treatment.</span>
+          </div>
+        <div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="114">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Dangerous Area Of Nose**** (Kiesellbachs Plexus)</span>
+          </div>
+        
+          <div class="q-line " data-idx="115">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Management Of Hematoma Septum***.</span>
+          </div>
+        
+          <div class="q-line " data-idx="116">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Management Of Septal Abscess***.</span>
+          </div>
+        
+          <div class="q-line " data-idx="117">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Management Of Nasal Septal Perforation***.</span>
+          </div>
+        <div class="sub-heading">Acute And Chronic Rhinitis</div><div class="tier-heading">LAQ/SAQ/VSAQs</div>
+          <div class="q-line " data-idx="118">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Atrophic Rhinitis**** (Ozaena) — Etiology, Clinical Features, Management / Surgical Treatment [15/5 marks]</span>
+          </div>
+        
+          <div class="q-line " data-idx="119">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Write Briefly On Rhinitis Caseosa****. (5/3 marks)</span>
+          </div>
+        
+          <div class="q-line " data-idx="120">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Add A Note On Rhinitis Sicca****. (3 marks)</span>
+          </div>
+        <div class="sub-heading">Granulomatous Diseases Of Nose</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="121">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Add A Note On Rhinoscleroma***.</span>
+          </div>
+        
+          <div class="q-line " data-idx="122">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Write About Mucormycosis***.</span>
+          </div>
+        
+          <div class="q-line " data-idx="123">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Add A Note On Rhinosporidiosis***.</span>
+          </div>
+        <div class="sub-heading">Miscellaneous Disorders Of Nasal Cavity</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="124">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Write Briefly On Rhinolith***.</span>
+          </div>
+        
+          <div class="q-line " data-idx="125">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Choanal Atresia.***</span>
+          </div>
+        
+          <div class="q-line " data-idx="126">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Csf Rhinorrhea.**** (5 Marks) [Etiology, C/F, Management]</span>
+          </div>
+        <div class="sub-heading">Allergic Rhinitis</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="127">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Describe The Etiology, Clinical Features And Management Of Allergic Rhinitis****</span>
+          </div>
+        
+          <div class="q-line " data-idx="128">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Tests To Screen Nasal Allergies.</span>
+          </div>
+        
+          <div class="q-line " data-idx="129">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Management Of Allergic Rhinitis.</span>
+          </div>
+        <div class="sub-heading">Vasomotor And Other Forms Of Non Allergic Rhinitis</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="130">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Describe The Etiology, Clinical Features And Management Of Vasomotor Rhinitis****.</span>
+          </div>
+        
+          <div class="q-line " data-idx="131">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Add A Note On Rhinitis Medica Mentosa****.</span>
+          </div>
+        <div class="sub-heading">Nasal Polyp</div><div class="tier-heading">LAQs</div>
+          <div class="q-line " data-idx="132">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Describe Nasal Polyposis**** — Etiopathogenesis, Clinical Features, Management. [5+5+5]</span>
+          </div>
+        
+          <div class="q-line " data-idx="133">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Enumerate Differential Diagnosis Of Unilateral Nasal Mass***. Describe Ethmoidal Polyposis**** — Etiopathogenesis, Clinical Features, Investigations And Management (3+3+4+5)</span>
+          </div>
+        <div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="134">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Write About Sinonasal Polyposis*** (Etiology And Management)</span>
+          </div>
+        
+          <div class="q-line " data-idx="135">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Add A Note On Antochoanal Polyp (Killian's Polyp)**** - C/F And Rx.</span>
+          </div>
+        
+          <div class="q-line " data-idx="136">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Differential Diagnoses Of Unilateral And Bilateral Nasal Obstruction.***</span>
+          </div>
+        
+          <div class="q-line " data-idx="137">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Differences Between Ethmoidal And Antrochoanal Polyp****. (5/3 marks)</span>
+          </div>
+        <div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="138">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Causes Of Nasal Obstruction</span>
+          </div>
+        
+          <div class="q-line " data-idx="139">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Mention Six Causes Of Nasal Obstruction.****</span>
+          </div>
+        
+          <div class="q-line " data-idx="140">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Youngs Syndrome.</span>
+          </div>
+        <div class="sub-heading">Epistaxis</div><div class="tier-heading">LAQs</div>
+          <div class="q-line " data-idx="141">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Describe Epistaxis******** — Etiology, Pathogenesis, Clinical Features, Investigations And Management (In A 15 Year Old Boy / 42 Year Old Man / 60 Year Old Man)</span>
+          </div>
+        <div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="142">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Write Briefly On Little's Area With Help Of Diagram And Its Clinical Importance.****</span>
+          </div>
+        
+          <div class="q-line " data-idx="143">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Investigations And Management Of Epistaxis.***</span>
+          </div>
+        <div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="144">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Little's Area (Kiesselbach's Plexus).****</span>
+          </div>
+        
+          <div class="q-line " data-idx="145">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Posterior Epistaxis.</span>
+          </div>
+        
+          <div class="q-line " data-idx="146">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">First-Aid Measures For Epistaxis**.</span>
+          </div>
+        
+          <div class="q-line " data-idx="147">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Anterior And Posterior Nasal Packing***</span>
+          </div>
+        <div class="sub-heading">Trauma To The Face</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="148">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Nasal Bone Fracture - Types, Causes And Management****</span>
+          </div>
+        
+          <div class="q-line " data-idx="149">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Le Fort Fractures Of Maxilla***.</span>
+          </div>
+        <div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="150">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Fracture Of Nasal Bone.</span>
+          </div>
+        
+          <div class="q-line " data-idx="151">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Mention The Causes Of Oroantral Fistula.</span>
+          </div>
+        <div class="sub-heading">Anatomy And Physiology Of Paranasal Sinuses</div><div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="152">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Describe The Anatomy And Functions Of PNS. (5 marks)</span>
+          </div>
+        
+          <div class="q-line " data-idx="153">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Write About Sphenoid Sinus. (3 marks).</span>
+          </div>
+        <div class="sub-heading">Acute And Chronic Sinusitis &amp; It's Complications</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="154">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Acute Maxillary Sinusitis - Etiopathology, C/F, Investigations And Treatment.</span>
+          </div>
+        
+          <div class="q-line " data-idx="155">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Chronic Frontal And Maxillary Sinusitis - Etiopathology, C/F And Management.</span>
+          </div>
+        
+          <div class="q-line " data-idx="156">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Add A Note On Fungal Sinusitis****.</span>
+          </div>
+        
+          <div class="q-line " data-idx="157">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Functional Endoscopic Sinus Surgery (Fess)**** - Indications And Complications.</span>
+          </div>
+        <div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="158">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Surgical Options For Chronic Maxillary Sinusitis.</span>
+          </div>
+        
+          <div class="q-line " data-idx="159">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Fess - Basic Principles / Indications.</span>
+          </div>
+        
+          <div class="q-line " data-idx="160">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Add A Note On Complications Of Sinusitis.</span>
+          </div>
+        
+          <div class="q-line " data-idx="161">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Write About Frontal Mucocele***.</span>
+          </div>
+        
+          <div class="q-line " data-idx="162">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>5.</span>
+            </span>
+            <span class="q-text-span">Enumerate The Orbital Complications Of Sinusitis.</span>
+          </div>
+        
+          <div class="q-line " data-idx="163">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>6.</span>
+            </span>
+            <span class="q-text-span">Intracranial Complications Of Sinusitis.</span>
+          </div>
+        
+          <div class="q-line " data-idx="164">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>7.</span>
+            </span>
+            <span class="q-text-span">Cavernous Sinus Thrombosis***</span>
+          </div>
+        <div class="sub-heading">Neoplasms Of Nasal Cavity And Pns &amp; Proptosis</div><div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="165">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Inverted Papilloma Of Nose (Ringertz Tumor****) - Etiology, C/F and Management</span>
+          </div>
+        
+          <div class="q-line " data-idx="166">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Fibrous Dysplasia.</span>
+          </div>
+        
+          <div class="q-line " data-idx="167">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Enumerate The Ent Causes Of Proptosis****</span>
+          </div>
+        <div class="major-heading">ORAL CAVITY &amp; SALIVARY GLANDS</div><div class="sub-heading">Common Disorders Of Oral Cavity</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="168">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">ORAL SUBMUCOUS FIBROSIS (OSF********) - Etiopathogenesis, C/F, Mx</span>
+          </div>
+        
+          <div class="q-line " data-idx="169">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Differential Diagnosis Of Ulcer In Mouth** (3 marks)</span>
+          </div>
+        
+          <div class="q-line " data-idx="170">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Vincents Angina.*** (3 marks)</span>
+          </div>
+        <div class="sub-heading">Tumours Of Oral Cavity</div><div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="171">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Premalignant Conditions Of Oral Cavity****.</span>
+          </div>
+        
+          <div class="q-line " data-idx="172">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Leukoplakia****.</span>
+          </div>
+        
+          <div class="q-line " data-idx="173">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Etiology Of Oral Malignancies.</span>
+          </div>
+        
+          <div class="q-line " data-idx="174">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Ranula****.</span>
+          </div>
+        <div class="sub-heading">Non-Neoplastic Conditions Of Salivary Gland</div><div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="175">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Acute Parotitis.</span>
+          </div>
+        
+          <div class="q-line " data-idx="176">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Salivary Calculus And Its Treatment***.</span>
+          </div>
+        <div class="sub-heading">Neoplasms Of Salivary Gland</div><div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="177">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">C/F Of Pleomorphic Adenoma***</span>
+          </div>
+        <div class="major-heading">PHARYNX</div><div class="sub-heading">Anatomy And Physiology Of Pharynx</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="178">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Add A Note On Waldeyer's Ring And Its Importance.***</span>
+          </div>
+        <div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="179">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Killians Dehiscence.***</span>
+          </div>
+        
+          <div class="q-line " data-idx="180">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Waldeyer's Ring***</span>
+          </div>
+        
+          <div class="q-line " data-idx="181">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Fossa Of Rosenmuller**.</span>
+          </div>
+        
+          <div class="q-line " data-idx="182">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Sinus Of Morgagni***</span>
+          </div>
+        
+          <div class="q-line " data-idx="183">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>5.</span>
+            </span>
+            <span class="q-text-span">Pyriform Fossa****.</span>
+          </div>
+        <div class="sub-heading">Adenoids</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="184">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Adenoiditis**** - Etiology, C/F &amp; Mgt.</span>
+          </div>
+        
+          <div class="q-line " data-idx="185">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Adenoid Facies. (5/3 marks****)</span>
+          </div>
+        <div class="sub-heading">Tumors Of Nasopharynx</div><div class="tier-heading">LAQs</div>
+          <div class="q-line " data-idx="186">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Describe Juvenile Nasopharyngeal Angiofibroma (JNA)**** — Etiopathology, Clinical features, Diagnosis And Management</span>
+          </div>
+        <div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="187">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Add A Note On Juvenile Nasopharyngeal Angiofibroma (Jna)*** - Etiology, Clinical Features, Diagnosis And Management.</span>
+          </div>
+        
+          <div class="q-line " data-idx="188">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Carcinoma Nasopharynx - Etiopathology, Clinical Feature And its Management.</span>
+          </div>
+        <div class="sub-heading">Acute And Chronic Pharyngitis</div><div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="189">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Tonsillar Keratosis</span>
+          </div>
+        
+          <div class="q-line " data-idx="190">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Keratosis Pharyngitis</span>
+          </div>
+        <div class="sub-heading">Acute And Chronic Tonsillitis</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="191">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Describe The Anatomy Of Palatine Tonsil</span>
+          </div>
+        
+          <div class="q-line " data-idx="192">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Write About Acute Tonsillitis - Clinical Features And Management</span>
+          </div>
+        
+          <div class="q-line " data-idx="193">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Add A Note On Membranous Tonsillitis OR Differential Diagnosis Of A White Patch On Tonsil****.</span>
+          </div>
+        
+          <div class="q-line " data-idx="194">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Add A Note Faucial Diphtheria.***</span>
+          </div>
+        
+          <div class="q-line " data-idx="195">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>5.</span>
+            </span>
+            <span class="q-text-span">A) Types Of Chronic Tonsillitis B) Cardinal Signs Of Chronic Tonsillitis**** C) Complications Of Chronic Tonsillitis.</span>
+          </div>
+        <div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="196">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Add A Note On Blood Supply Of Palatine Tonsil.</span>
+          </div>
+        
+          <div class="q-line " data-idx="197">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Membranous Conditions Of Tonsil</span>
+          </div>
+        
+          <div class="q-line " data-idx="198">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Tonsillolith***</span>
+          </div>
+        
+          <div class="q-line " data-idx="199">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Lingual Tonsillitis.</span>
+          </div>
+        <div class="sub-heading">Head And Neck Space Infections</div><div class="tier-heading">LAQs</div>
+          <div class="q-line " data-idx="200">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Enumerate Conditions Presenting With Trismus. Discuss Etiopathology, C/F, Management Of Peritonsillar Abscess (Quincy)</span>
+          </div>
+        
+          <div class="q-line " data-idx="201">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Describe Anatomy Of Retro Pharyngeal Space. Discuss Retro Pharyngeal Abscess — Etiopathogenesis, C/F, Management</span>
+          </div>
+        <div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="202">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Write Short Note On Ludwig's Angina****</span>
+          </div>
+        
+          <div class="q-line " data-idx="203">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Peritonsillar Abscess (Quincy)**** - Define, Etiopathogenesis, Clinical Features And Management.</span>
+          </div>
+        
+          <div class="q-line " data-idx="204">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Retro Pharyngeal Abscess**** - Etiology And Management + Clinical Features.</span>
+          </div>
+        
+          <div class="q-line " data-idx="205">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Parapharyngeal Space And Abscess.</span>
+          </div>
+        <div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="206">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Ludwigs Angina</span>
+          </div>
+        
+          <div class="q-line " data-idx="207">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Quincy</span>
+          </div>
+        
+          <div class="q-line " data-idx="208">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Space Of Gillette</span>
+          </div>
+        
+          <div class="q-line " data-idx="209">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Acute Retropharyngeal Abscess</span>
+          </div>
+        
+          <div class="q-line " data-idx="210">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4 (dup).</span>
+            </span>
+            <span class="q-text-span">Chronic Retropharyngeal Abscess.</span>
+          </div>
+        
+          <div class="q-line " data-idx="211">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>5.</span>
+            </span>
+            <span class="q-text-span">Parapharyngeal Space.</span>
+          </div>
+        <div class="sub-heading">Tumors Of Oropharynx</div><div class="tier-heading">SAQ/VSAQs</div>
+          <div class="q-line " data-idx="212">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Causes Of Oropharyngeal Cancer.</span>
+          </div>
+        
+          <div class="q-line " data-idx="213">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Elongated Styloid Process*** (Eagle's Syndrome) - 3/5 Marks.</span>
+          </div>
+        <div class="sub-heading">Miscellaneous</div><div class="tier-heading">SAQ/VSAQs</div>
+          <div class="q-line " data-idx="214">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Post-Cricoid Malignancy.</span>
+          </div>
+        
+          <div class="q-line " data-idx="215">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Obstructive Sleep Apnea Syndrome****</span>
+          </div>
+        <div class="major-heading">LARYNX AND TRACHEA</div><div class="sub-heading">Anatomy And Physiology Of Larynx</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="216">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Describe The Intrinsic Muscles Of Larynx.</span>
+          </div>
+        
+          <div class="q-line " data-idx="217">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Differences Between Adult And Infants Larynx***.</span>
+          </div>
+        
+          <div class="q-line " data-idx="218">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Describe The Functions Of Larynx***.</span>
+          </div>
+        
+          <div class="q-line " data-idx="219">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Laryngotracheal Trauma.</span>
+          </div>
+        <div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="220">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Mention The Laryngeal Cartilages - Unpaired Cartilages.</span>
+          </div>
+        
+          <div class="q-line " data-idx="221">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Thyroid Cartilage</span>
+          </div>
+        
+          <div class="q-line " data-idx="222">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Laryngeal Ventricle</span>
+          </div>
+        <div class="sub-heading">Acute &amp; Chronic Inflammations Of Larynx</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="223">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">C/F And Management Of Acute Epiglotitis.****</span>
+          </div>
+        
+          <div class="q-line " data-idx="224">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Add Note On Laryngeal Diphtheria.</span>
+          </div>
+        
+          <div class="q-line " data-idx="225">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Reinke's Edema**** (3/5 marks)</span>
+          </div>
+        
+          <div class="q-line " data-idx="226">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Tuberculosis Of Larynx - Clinical Features.</span>
+          </div>
+        <div class="sub-heading">Congenital Lesions Of Larynx</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="227">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Define STRIDOR*******. Enumerate The Causes Of Stridor &amp; c/f. How Will You Manage Patient Of Stridor?</span>
+          </div>
+        <div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="228">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Laryngomalacia****</span>
+          </div>
+        
+          <div class="q-line " data-idx="229">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Stridor - Define, Causes***</span>
+          </div>
+        
+          <div class="q-line " data-idx="230">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Subglottic Stenosis.</span>
+          </div>
+        
+          <div class="q-line " data-idx="231">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Laryngeal Web****.</span>
+          </div>
+        <div class="sub-heading">Laryngeal Paralysis</div><div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="232">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Nerve Supply Of Larynx.</span>
+          </div>
+        
+          <div class="q-line " data-idx="233">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Causes Of Vocal Cord Palsy</span>
+          </div>
+        
+          <div class="q-line " data-idx="234">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Recurrent Laryngeal Nerve.</span>
+          </div>
+        <div class="sub-heading">Benign Tumors Of Larynx</div><div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="235">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Juvenile Laryngeal Papillomatosis - Etiopathology, Clinical Features, Management And Complications.****</span>
+          </div>
+        
+          <div class="q-line " data-idx="236">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Singer's Nodule (Vocal Nodule***) - Pathology And Management.</span>
+          </div>
+        
+          <div class="q-line " data-idx="237">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Laryngocele. (3 marks)</span>
+          </div>
+        
+          <div class="q-line " data-idx="238">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Vocal Cord Polyps**** (3 marks)</span>
+          </div>
+        <div class="sub-heading">Cancer Larynx</div><div class="tier-heading">LAQ/SAQs</div>
+          <div class="q-line " data-idx="239">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Carcinoma Larynx - Etiology, Symptoms &amp; Signs, Investigations And Treatment. (15/5 marks).</span>
+          </div>
+        <div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="240">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Add A Note On Glottic Cancers. (3/5 mark)</span>
+          </div>
+        
+          <div class="q-line " data-idx="241">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Tnm Classification Of Carcinoma Of Glottis</span>
+          </div>
+        
+          <div class="q-line " data-idx="242">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Stage Iii Carcinoma Larynx Management.</span>
+          </div>
+        <div class="tier-heading">SAQ/VSAQs</div>
+          <div class="q-line " data-idx="243">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>5.</span>
+            </span>
+            <span class="q-text-span">T1 Glottic Malignancy.</span>
+          </div>
+        
+          <div class="q-line " data-idx="244">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>6.</span>
+            </span>
+            <span class="q-text-span">Esophageal Voice****</span>
+          </div>
+        <div class="sub-heading">Voice And Speech Disorders</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="245">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Hoarse Voice - Causes In A 50 Year Old Male*** (3 marks)</span>
+          </div>
+        
+          <div class="q-line " data-idx="246">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Puberphonia****.</span>
+          </div>
+        
+          <div class="q-line " data-idx="247">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Rhinolalia****. (Aperta*, Clausa*)</span>
+          </div>
+        <div class="sub-heading">Tracheostomy And Other Procedures For Airway Management</div><div class="tier-heading">LAQs</div>
+          <div class="q-line " data-idx="248">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Tracheostomy — Define, Types, Indications, Procedure And Complications</span>
+          </div>
+        <div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="249">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Post-Operative Care Or Management After Tracheostomy.</span>
+          </div>
+        
+          <div class="q-line " data-idx="250">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Indications And Complications For Tracheostomy****.</span>
+          </div>
+        
+          <div class="q-line " data-idx="251">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Decannulation Of Tracheostomy***</span>
+          </div>
+        <div class="sub-heading">Foreign Body In Bronchus</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="252">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Foreign Body In Bronchus And Its Management.***</span>
+          </div>
+        
+          <div class="q-line " data-idx="253">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Heimlich's Maneuver***.</span>
+          </div>
+        <div class="major-heading">OESOPHAGUS</div><div class="sub-heading">Diseases Of Esophagus</div><div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="254">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Write About Esophageal Strictures.</span>
+          </div>
+        
+          <div class="q-line " data-idx="255">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Add A Note On Plummer-Vinson Syndrome**** (3/5 marks).</span>
+          </div>
+        
+          <div class="q-line " data-idx="256">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2 (dup).</span>
+            </span>
+            <span class="q-text-span">Achalasia Cardia****. (3m)</span>
+          </div>
+        
+          <div class="q-line " data-idx="257">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Gerd (Gastroesophageal Reflex Disease). (3m)</span>
+          </div>
+        
+          <div class="q-line " data-idx="258">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Globus Pharyngesus (Globus Hystericus)****.</span>
+          </div>
+        
+          <div class="q-line " data-idx="259">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>5.</span>
+            </span>
+            <span class="q-text-span">Esophageal Perforations - Causes****</span>
+          </div>
+        
+          <div class="q-line " data-idx="260">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>6.</span>
+            </span>
+            <span class="q-text-span">Diffuse Esophageal Spasm.</span>
+          </div>
+        <div class="sub-heading">Dysphagia</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="261">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Dysphagia*** - Causes And Management</span>
+          </div>
+        
+          <div class="q-line " data-idx="262">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Dysphagia Lusoria.</span>
+          </div>
+        <div class="sub-heading">Foreign Body In Food Passages</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="263">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">A) Foreign Body In Crico Pharynx B) Foreign Body In Esophagus.</span>
+          </div>
+        
+          <div class="q-line " data-idx="264">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Management Of Ingested Foreign Body***.</span>
+          </div>
+        <div class="major-heading">RECENT ADVANCES, CLINICAL METHODS, OPERATIVE &amp; MISC</div><div class="sub-heading">Recent Advances</div><div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="265">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">LASER*** - Define, Types, Applications In Ent.</span>
+          </div>
+        
+          <div class="q-line " data-idx="266">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Cryosurgery In Ent.</span>
+          </div>
+        
+          <div class="q-line " data-idx="267">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Enumerate The Complications Of Radiotherapy.</span>
+          </div>
+        
+          <div class="q-line " data-idx="268">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Palliative Treatment.</span>
+          </div>
+        
+          <div class="q-line " data-idx="269">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>5.</span>
+            </span>
+            <span class="q-text-span">Ent Manifestations In Acquired Immunodeficiency Syndrome (Aids)****.</span>
+          </div>
+        <div class="sub-heading">Clinical Methods In Ent &amp; Neck Masses</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="270">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Anterior Rhinoscopy And Posterior Rhinoscopy*** (Diagram Of Structures Seen)</span>
+          </div>
+        
+          <div class="q-line " data-idx="271">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Enumerate The Causes Of Trismus**. (3 marks)</span>
+          </div>
+        
+          <div class="q-line " data-idx="272">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Indirect Laryngoscopy****. (Diagrammatic View Of Structure Seen)</span>
+          </div>
+        <div class="tier-heading">VSAQs</div>
+          <div class="q-line " data-idx="273">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">A) Differential Diagnosis Of Midline Neck Swelling*** B) Differential Diagnosis Of A Lateral Neck Swellings***</span>
+          </div>
+        
+          <div class="q-line " data-idx="274">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Thyroclosal Cyst****</span>
+          </div>
+        
+          <div class="q-line " data-idx="275">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Branchial Cyst.***</span>
+          </div>
+        
+          <div class="q-line " data-idx="276">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Plunging Ranula.</span>
+          </div>
+        <div class="sub-heading">Operative Surgery</div><div class="tier-heading">SAQs</div>
+          <div class="q-line " data-idx="277">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">MYRINGOTOMY - Indications, Procedure And Complications.****</span>
+          </div>
+        
+          <div class="q-line " data-idx="278">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Indications For Grommet Insertion In Ear.*** (3 marks)</span>
+          </div>
+        
+          <div class="q-line " data-idx="279">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">Define Coalescent Mastoiditis. Describe Cortical Mastoidectomy.****</span>
+          </div>
+        
+          <div class="q-line " data-idx="280">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Discuss The Complications Of Mastoidectomy***.</span>
+          </div>
+        
+          <div class="q-line " data-idx="281">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>5.</span>
+            </span>
+            <span class="q-text-span">Add A Note On Modified Radical Mastoidectomy***.</span>
+          </div>
+        
+          <div class="q-line " data-idx="282">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>6.</span>
+            </span>
+            <span class="q-text-span">Graft Materials For Myringoplasty. (3)</span>
+          </div>
+        
+          <div class="q-line " data-idx="283">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>7.</span>
+            </span>
+            <span class="q-text-span">Write About Antral Lavage / Antral Wash****. (3 marks)</span>
+          </div>
+        
+          <div class="q-line " data-idx="284">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>8.</span>
+            </span>
+            <span class="q-text-span">Caldwell-Luc's Operation - Indications, Procedure And Complications****</span>
+          </div>
+        
+          <div class="q-line " data-idx="285">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>9.</span>
+            </span>
+            <span class="q-text-span">Discuss The Differences Between Septoplasty And Sub Mucus Resection Of Nasal Septum (Smr)**** Operation. (3/5 marks)</span>
+          </div>
+        
+          <div class="q-line " data-idx="286">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>10.</span>
+            </span>
+            <span class="q-text-span">Add A Note On Diagnostic Nasal Endoscopy***</span>
+          </div>
+        
+          <div class="q-line " data-idx="287">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>11.</span>
+            </span>
+            <span class="q-text-span">Endoscopic Sinus Surgery.</span>
+          </div>
+        
+          <div class="q-line " data-idx="288">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>12.</span>
+            </span>
+            <span class="q-text-span">Direct Laryngoscopy**** - Indications And Contraindications</span>
+          </div>
+        
+          <div class="q-line " data-idx="289">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>13.</span>
+            </span>
+            <span class="q-text-span">Bronchoscopy**** - Indications, Contraindications And Complications</span>
+          </div>
+        
+          <div class="q-line " data-idx="290">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>14.</span>
+            </span>
+            <span class="q-text-span">Esophagoscopy*** - Indications, Contraindications And Complications [of rigid esophagoscopy].</span>
+          </div>
+        
+          <div class="q-line " data-idx="291">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>15.</span>
+            </span>
+            <span class="q-text-span">TONSILLECTOMY**** - Indications And Complications.</span>
+          </div>
+        
+          <div class="q-line " data-idx="292">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>16.</span>
+            </span>
+            <span class="q-text-span">Secondary Hemorrhage In Tonsillectomy / Reaction Hemorrhage Following Tonsillectomy And Its Management.***</span>
+          </div>
+        
+          <div class="q-line " data-idx="293">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>17.</span>
+            </span>
+            <span class="q-text-span">Adenoidectomy - Indications And Complications******</span>
+          </div>
+        <div class="sub-heading">Miscellaneous</div><div class="tier-heading">SAQ/VSAQs</div>
+          <div class="q-line " data-idx="294">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>1.</span>
+            </span>
+            <span class="q-text-span">Tracheostomy Tubes - Types, Advantages And Disadvantage</span>
+          </div>
+        
+          <div class="q-line " data-idx="295">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>2.</span>
+            </span>
+            <span class="q-text-span">Glandular Fever</span>
+          </div>
+        
+          <div class="q-line " data-idx="296">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>3.</span>
+            </span>
+            <span class="q-text-span">TNM Staging And Its Clinical Application.</span>
+          </div>
+        
+          <div class="q-line " data-idx="297">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>4.</span>
+            </span>
+            <span class="q-text-span">Precancerous Conditions In Ent And Aerobic Infection In Ent.</span>
+          </div>
+        
+          <div class="q-line " data-idx="298">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>5.</span>
+            </span>
+            <span class="q-text-span">Role Of Local Anaesthesia In Ent.</span>
+          </div>
+        
+          <div class="q-line " data-idx="299">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>6.</span>
+            </span>
+            <span class="q-text-span">Nasal Decongestants.******</span>
+          </div>
+        
+          <div class="q-line " data-idx="300">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>7.</span>
+            </span>
+            <span class="q-text-span">Dangerous Area Of Face</span>
+          </div>
+        
+          <div class="q-line " data-idx="301">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>8.</span>
+            </span>
+            <span class="q-text-span">Newer Generation Of Antihistamics.</span>
+          </div>
+        
+          <div class="q-line " data-idx="302">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>9.</span>
+            </span>
+            <span class="q-text-span">External Carotid Artery Branches***.</span>
+          </div>
+        
+          <div class="q-line " data-idx="303">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>10.</span>
+            </span>
+            <span class="q-text-span">Post-Nasal Drip</span>
+          </div>
+        
+          <div class="q-line " data-idx="304">
+            <span class="q-num-wrap">
+              <span class="tick-mark">✓</span>
+              <span>11.</span>
+            </span>
+            <span class="q-text-span">Cold Abcess Of Neck.</span>
+          </div>
+        </div>
       </div>
     </div>
   </div>
 
   <!-- Layer 2: Full-Screen Distraction-Free Reading Mode -->
-  <div class="modal-overlay theme-paper" id="readerModal">
+  <div class="modal-overlay theme-paper open" id="readerModal">
     <div class="modal-nav">
       <div class="nav-group">
-        <button type="button" class="m-btn" id="prevBtn">&larr; Prev</button>
-        <button type="button" class="m-btn" id="nextBtn">Next &rarr;</button>
-        <button type="button" class="m-btn tick-btn" id="toggleDoneBtn">&#10003; Mark Completed</button>
+        <button type="button" class="m-btn" id="prevBtn" disabled="">← Prev</button>
+        <button type="button" class="m-btn" id="nextBtn">Next →</button>
+        <button type="button" class="m-btn tick-btn on" id="toggleDoneBtn">✓ Completed</button>
       </div>
       <div class="nav-group">
         <button type="button" class="m-btn theme-btn active" data-theme="theme-paper">Paper</button>
         <button type="button" class="m-btn theme-btn" data-theme="theme-chatgpt">ChatGPT Dark</button>
         <button type="button" class="m-btn theme-btn" data-theme="theme-sepia">Sepia</button>
         <button type="button" class="m-btn theme-btn" data-theme="theme-mint">Mint</button>
-        <button type="button" class="m-btn close-btn" id="closeModalBtn">&times; Close</button>
+        <button type="button" class="m-btn close-btn" id="closeModalBtn">× Close</button>
       </div>
     </div>
 
     <div class="modal-body">
-      <div class="m-crumb" id="modalCrumb"></div>
-      <h2 class="m-q-title" id="modalQuestion"></h2>
+      <div class="m-crumb" id="modalCrumb">EAR • Anatomy Of Ear • SAQ 1 (Page 1)</div>
+      <h2 class="m-q-title" id="modalQuestion">1. Describe The Anatomy Of Tympanic Membrane. Draw Neat Labelled Diagram Of Tympanic Membrane.****</h2>
 
       <div class="answer-layout">
         <div class="answer-main-col">
@@ -654,7 +3159,102 @@
             </div>
           </div>
 
-          <textarea class="ans-textarea" id="answerInput" placeholder="Paste ChatGPT response or write your answer here... (Use [[IMG:1]] or tap Insert in Text on any photo to place diagrams inline!)"></textarea>
+          <div class="edit-img-bar" id="editImgBar" style="display: flex;">
+            <button type="button" class="m-btn primary" id="inlineInsertPhotoBtn" style="font-size:12.5px;padding:5px 10px;">+ Insert Image at Cursor</button>
+            <button type="button" class="m-btn" id="inlinePasteImgBtn" style="font-size:12.5px;padding:5px 10px;">Paste Image at Cursor</button>
+            <span style="font-size:12px;color:var(--mm);">Images appear inline right between your text in Read Mode</span>
+          </div>
+          <div class="rich-editor" id="richEditor" contenteditable="true" data-placeholder="Paste ChatGPT response or write your answer here... Tap + Insert Image at Cursor to place actual diagrams right between your text!" style="display: block;"><p style="margin-bottom: 14px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 21px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-family: TimesNewRomanPS-BoldMT; font-weight: bold; font-kerning: none;">Aditus ad Antrum ⭐</span></p>
+<p style="margin-bottom: 12px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">ENT – 5 Marks</span></p>
+<p style="margin-bottom: 12px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Let’s understand this simply. Middle ear lo nunchi mastoid air cells ki velladaniki oka small passage untundi. Aa passage ne Aditus ad Antrum antaru.</span></p>
+<p style="margin-bottom: 14px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 21px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-family: TimesNewRomanPS-BoldMT; font-weight: bold; font-kerning: none;">1. Definition</span></p>
+<p style="margin-bottom: 12px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Aditus ad antrum is a bony passage connecting the epitympanic recess (attic of middle ear) with the mastoid antrum.</span></p>
+<p style="margin-bottom: 14px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 21px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-family: TimesNewRomanPS-BoldMT; font-weight: bold; font-kerning: none;">2. Location</span></p>
+<ul>
+<li style="margin: 0px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Present in the posterior wall of middle ear.</span></li>
+<li style="margin: 0px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Connects middle ear with mastoid antrum.</span></li>
+<li style="margin: 0px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Lies above the facial nerve canal.</span></li>
+</ul>
+<p style="margin-bottom: 14px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 21px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-family: TimesNewRomanPS-BoldMT; font-weight: bold; font-kerning: none;">3. Boundaries ⭐</span></p>
+<p style="margin-bottom: 12px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Remember these important boundaries:</span></p>
+<table width="964.0" cellspacing="0" cellpadding="0" style="width: 964px; border-style: solid; border-width: 1px; border-color: rgb(0, 0, 0);">
+<tbody>
+<tr>
+<td valign="middle" style="width: 227.3px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 8.0px 12.0px 8.0px 12.0px">
+<p style="margin-bottom: 12px; text-align: center; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 12px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-family: TimesNewRomanPS-BoldMT; font-weight: bold; font-kerning: none;">Boundary</span></p>
+</td>
+<td valign="middle" style="width: 686.6px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 8.0px 12.0px 8.0px 12.0px">
+<p style="margin-bottom: 12px; text-align: center; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-family: TimesNewRomanPS-BoldMT; font-weight: bold; font-kerning: none;">Structure</span></p>
+</td>
+</tr>
+<tr>
+<td valign="middle" style="width: 227.3px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 8.0px 12.0px 8.0px 12.0px">
+<p style="margin-bottom: 12px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 12px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Roof</span></p>
+</td>
+<td valign="middle" style="width: 686.6px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 8.0px 12.0px 8.0px 12.0px">
+<p style="margin-bottom: 12px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Tegmen tympani</span></p>
+</td>
+</tr>
+<tr>
+<td valign="middle" style="width: 227.3px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 8.0px 12.0px 8.0px 12.0px">
+<p style="margin-bottom: 12px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 12px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Floor</span></p>
+</td>
+<td valign="middle" style="width: 686.6px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 8.0px 12.0px 8.0px 12.0px">
+<p style="margin-bottom: 12px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Lateral semicircular canal</span></p>
+</td>
+</tr>
+<tr>
+<td valign="middle" style="width: 227.3px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 8.0px 12.0px 8.0px 12.0px">
+<p style="margin-bottom: 12px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 12px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Medial wall</span></p>
+</td>
+<td valign="middle" style="width: 686.6px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 8.0px 12.0px 8.0px 12.0px">
+<p style="margin-bottom: 12px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Facial nerve canal</span></p>
+</td>
+</tr>
+<tr>
+<td valign="middle" style="width: 227.3px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 8.0px 12.0px 8.0px 12.0px">
+<p style="margin-bottom: 12px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 12px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Lateral wall</span></p>
+</td>
+<td valign="middle" style="width: 686.6px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 8.0px 12.0px 8.0px 12.0px">
+<p style="margin-bottom: 12px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Fossa incudis</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p style="margin-bottom: 14px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 21px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-family: TimesNewRomanPS-BoldMT; font-weight: bold; font-kerning: none;">4. Contents</span></p>
+<ul>
+<li style="margin: 0px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Short process of incus.</span></li>
+<li style="margin: 0px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Posterior ligament of incus.</span></li>
+</ul>
+<p style="margin-bottom: 14px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 21px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-family: TimesNewRomanPS-BoldMT; font-weight: bold; font-kerning: none;">5. Communications</span></p>
+<p style="margin-bottom: 12px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Aditus ad antrum connects:</span></p>
+<p style="margin-bottom: 12px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Epitympanic recess (Attic)</span></p>
+<p style="margin-bottom: 12px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">↓</span></p>
+<p style="margin-bottom: 12px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Aditus ad antrum</span></p>
+<p style="margin-bottom: 12px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">↓</span></p>
+<p style="margin-bottom: 12px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Mastoid antrum</span></p>
+<p style="margin-bottom: 12px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">↓</span></p>
+<p style="margin-bottom: 12px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Mastoid air cells</span></p>
+<p style="margin-bottom: 14px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 21px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-family: TimesNewRomanPS-BoldMT; font-weight: bold; font-kerning: none;">6. Clinical Importance ⭐</span></p>
+<ul>
+<li style="margin: 0px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Acute mastoiditis: Infection can spread from middle ear to mastoid antrum through aditus.</span></li>
+<li style="margin: 0px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Cholesteatoma: Can extend from attic into mastoid antrum through aditus.</span></li>
+<li style="margin: 0px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Surgical importance: Important landmark during mastoid surgery.</span></li>
+<li style="margin: 0px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Obstruction: Can interfere with ventilation and drainage of mastoid air cell system.</span></li>
+</ul>
+<p style="margin-bottom: 14px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 21px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-family: TimesNewRomanPS-BoldMT; font-weight: bold; font-kerning: none;">Quick exam revision</span></p>
+<p style="margin-bottom: 12px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Aditus ad antrum = Passage between attic and mastoid antrum.</span></p>
+<ul>
+<li style="margin: 0px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Location – Posterior wall of middle ear.</span></li>
+<li style="margin: 0px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Roof – Tegmen tympani.</span></li>
+<li style="margin: 0px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Floor – Lateral semicircular canal.</span></li>
+<li style="margin: 0px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Medial – Facial nerve canal.</span></li>
+<li style="margin: 0px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Lateral – Fossa incudis.</span></li>
+<li style="margin: 0px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Contents – Short process of incus.</span></li>
+<li style="margin: 0px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Importance – Spread of infection and cholesteatoma.</span></li>
+</ul>
+<p style="margin-bottom: 12px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">Memory trick: Attic → Aditus → Antrum → Air cells.</span></p>
+<p style="margin-bottom: 12px; font-style: normal; font-variant-caps: normal; font-width: normal; font-size: 20px; line-height: normal; font-family: Times New Roman; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);"><span style="font-kerning: none;">This pathway is very important in ENT anatomy. Don’t confuse aditus ad antrum with the mastoid antrum itself!</span></p><div><span style="font-kerning: none;"><br></span></div></div>
           <div class="ans-read" id="answerRead" style="display:none;"></div>
 
           <div class="vb-box">
@@ -664,7 +3264,7 @@
             <div class="vb-btns">
               <button type="button" class="m-btn primary" id="choosePhotoBtn">Choose Photo / File</button>
               <button type="button" class="m-btn" id="pasteClipBtn">Paste Clipboard Image</button>
-              <input type="file" id="photoFileInput" accept="image/*" multiple style="display:none">
+              <input type="file" id="photoFileInput" accept="image/*" multiple="" style="display:none">
             </div>
             <div class="paste-pad" id="pastePad" contenteditable="true">Tap &amp; hold here to Paste an image from your iPhone/iPad clipboard</div>
             <div class="img-grid" id="imgGrid"></div>
@@ -691,15 +3291,15 @@
     <div class="sync-card">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
         <h3>Sync Across iPhone &amp; iPad</h3>
-        <button type="button" class="m-btn close-btn" id="closeSyncBtn">&times;</button>
+        <button type="button" class="m-btn close-btn" id="closeSyncBtn">×</button>
       </div>
       <p>Your answers, ticks, and photos save locally on this device automatically. Sign in with Google below for real-time <strong>Firebase Cloud Firestore</strong> sync across your iPhone and iPad:</p>
 
       <div class="sync-sec" style="border-top:none;padding-top:4px;margin-top:4px;">
         <strong>1. Firebase Cloud Firestore Sync (Real-Time)</strong>
-        <p id="fbAuthStatus" style="margin-top:4px;font-weight:600;color:#1d4ed8;">Checking Firebase status...</p>
+        <p id="fbAuthStatus" style="margin-top:4px;font-weight:600;color:#1d4ed8;">Not signed in — sign in to sync real-time with Firestore.</p>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button type="button" class="m-btn primary" id="fbSignInBtn">Sign in with Google</button>
+          <button type="button" class="m-btn primary" id="fbSignInBtn" style="display: inline-block;">Sign in with Google</button>
           <button type="button" class="m-btn" id="fbSignOutBtn" style="display:none;">Sign Out</button>
           <button type="button" class="m-btn" id="fbSyncNowBtn" style="display:none;">Push Local to Cloud</button>
         </div>
@@ -729,7 +3329,7 @@
 
   <!-- Lightbox -->
   <div class="lightbox" id="lightbox">
-    <button type="button" class="lightbox-close" id="closeLightboxBtn">&times; Close</button>
+    <button type="button" class="lightbox-close" id="closeLightboxBtn">× Close</button>
     <img id="lightboxImg" alt="Attached note image">
   </div>
 
@@ -945,9 +3545,10 @@
       document.getElementById("modalQuestion").textContent = `${q.qNum}. ${q.text}`;
 
       const savedText = (stateMap[q.id] && stateMap[q.id].text) ? stateMap[q.id].text : "";
-      document.getElementById("answerInput").value = savedText;
+      const curImgs = await getImages(q.id);
+      loadIntoRichEditor(savedText, curImgs);
       isReadMode = savedText.trim().length > 0;
-      syncEditorMode();
+      await syncEditorMode();
       syncDoneBtn(q.id);
       await renderModalImages(q.id);
 
@@ -965,7 +3566,7 @@
     }
 
 
-    function formatInlineMd(str, imgs) {
+    function formatInlineMd(str, imgs, editMode) {
       let s = escapeHtml(str);
       s = s.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
       s = s.replace(/\*(.+?)\*/g, "<em>$1</em>");
@@ -973,14 +3574,15 @@
       s = s.replace(/\[\[IMG:(\d+)\]\]/g, (_, numStr) => {
         const idx = parseInt(numStr, 10) - 1;
         if (imgs && imgs[idx]) {
-          return `</p><div class="inline-img-card"><img src="${imgs[idx]}" class="zoomable-img" alt="Diagram ${idx + 1}"></div><p>`;
+          const del = editMode ? `<button type="button" class="inline-del-btn" data-img-idx="${idx + 1}">&times;</button>` : "";
+          return `</p><div class="inline-img-card" contenteditable="false" data-img-idx="${idx + 1}"><img src="${imgs[idx]}" class="zoomable-img" alt="Diagram ${idx + 1}">${del}</div><p>`;
         }
         return "";
       });
       return s;
     }
 
-    function renderChatGptMarkdown(raw, imgs) {
+    function renderChatGptMarkdown(raw, imgs, editMode) {
       const lines = raw.split(String.fromCharCode(10));
       let out = "";
       let inUl = false;
@@ -998,7 +3600,7 @@
         tableRows.forEach((row, rIdx) => {
           if (row.every(c => /^[-:]+$/.test(c.trim()))) return;
           const tag = rIdx === 0 ? "th" : "td";
-          tHtml += "<tr>" + row.map(c => `<${tag}>${formatInlineMd(c.trim(), imgs)}</${tag}>`).join("") + "</tr>";
+          tHtml += "<tr>" + row.map(c => `<${tag}>${formatInlineMd(c.trim(), imgs, editMode)}</${tag}>`).join("") + "</tr>";
         });
         tHtml += "</table>";
         out += tHtml;
@@ -1023,7 +3625,8 @@
           flushTable();
           const idx = parseInt(imgOnly[1], 10) - 1;
           if (imgs && imgs[idx]) {
-            out += `<div class="inline-img-card"><img src="${imgs[idx]}" class="zoomable-img" alt="Diagram ${idx + 1}"></div>`;
+            const del = editMode ? `<button type="button" class="inline-del-btn" data-img-idx="${idx + 1}">&times;</button>` : "";
+            out += `<div class="inline-img-card" contenteditable="false" data-img-idx="${idx + 1}"><img src="${imgs[idx]}" class="zoomable-img" alt="Diagram ${idx + 1}">${del}</div>`;
           }
           continue;
         }
@@ -1044,14 +3647,14 @@
         if (hMatch) {
           closeLists();
           const lvl = hMatch[1].length;
-          out += `<h${lvl}>${formatInlineMd(hMatch[2], imgs)}</h${lvl}>`;
+          out += `<h${lvl}>${formatInlineMd(hMatch[2], imgs, editMode)}</h${lvl}>`;
           continue;
         }
 
         // Section heading like "1. Answer skeleton - Headings" or "2. Structure" when short
         if (/^\d+\.\s+[A-Z]/.test(trimmed) && trimmed.length < 65 && !inOl) {
           closeLists();
-          out += `<h2>${formatInlineMd(trimmed, imgs)}</h2>`;
+          out += `<h2>${formatInlineMd(trimmed, imgs, editMode)}</h2>`;
           continue;
         }
 
@@ -1060,7 +3663,7 @@
         if (ulMatch) {
           if (inOl) { out += "</ol>"; inOl = false; }
           if (!inUl) { out += "<ul>"; inUl = true; }
-          out += `<li>${formatInlineMd(ulMatch[1], imgs)}</li>`;
+          out += `<li>${formatInlineMd(ulMatch[1], imgs, editMode)}</li>`;
           continue;
         }
 
@@ -1069,12 +3672,12 @@
         if (olMatch) {
           if (inUl) { out += "</ul>"; inUl = false; }
           if (!inOl) { out += "<ol>"; inOl = true; }
-          out += `<li>${formatInlineMd(olMatch[1], imgs)}</li>`;
+          out += `<li>${formatInlineMd(olMatch[1], imgs, editMode)}</li>`;
           continue;
         }
 
         closeLists();
-        out += `<p>${formatInlineMd(trimmed, imgs)}</p>`;
+        out += `<p>${formatInlineMd(trimmed, imgs, editMode)}</p>`;
       }
 
       closeLists();
@@ -1082,31 +3685,135 @@
       return out;
     }
 
+
+    function serializeRichEditor() {
+      const ed = document.getElementById("richEditor");
+      const clone = ed.cloneNode(true);
+      clone.querySelectorAll(".inline-img-card[data-img-idx]").forEach(card => {
+        const idx = card.getAttribute("data-img-idx");
+        const p = document.createElement("p");
+        p.textContent = "[[IMG:" + idx + "]]";
+        card.replaceWith(p);
+      });
+      // Convert block elements cleanly to preserve structure & Markdown/HTML
+      let out = "";
+      function walk(node) {
+        if (node.nodeType === 3) {
+          out += node.nodeValue;
+        } else if (node.nodeType === 1) {
+          const tag = node.tagName.toLowerCase();
+          if (tag === "br") { out += String.fromCharCode(10); return; }
+          if (tag === "table") {
+            const rows = Array.from(node.querySelectorAll("tr"));
+            rows.forEach((tr, rI) => {
+              const cells = Array.from(tr.children).map(c => c.textContent.trim().replace(/\|/g, "/"));
+              out += "| " + cells.join(" | ") + " |" + String.fromCharCode(10);
+              if (rI === 0) out += "| " + cells.map(() => "---").join(" | ") + " |" + String.fromCharCode(10);
+            });
+            out += String.fromCharCode(10);
+            return;
+          }
+          if (tag === "li") {
+            const parentTag = node.parentElement ? node.parentElement.tagName.toLowerCase() : "ul";
+            out += (parentTag === "ol" ? "1. " : "- ");
+            Array.from(node.childNodes).forEach(walk);
+            out += String.fromCharCode(10);
+            return;
+          }
+          if (tag === "h1" || tag === "h2" || tag === "h3") {
+            const hashes = tag === "h1" ? "# " : (tag === "h2" ? "## " : "### ");
+            out += hashes;
+            Array.from(node.childNodes).forEach(walk);
+            out += String.fromCharCode(10);
+            return;
+          }
+          if (tag === "strong" || tag === "b") {
+            out += "**";
+            Array.from(node.childNodes).forEach(walk);
+            out += "**";
+            return;
+          }
+          if (tag === "em" || tag === "i") {
+            out += "*";
+            Array.from(node.childNodes).forEach(walk);
+            out += "*";
+            return;
+          }
+          const isBlock = ["div", "p", "ul", "ol", "blockquote"].includes(tag);
+          Array.from(node.childNodes).forEach(walk);
+          if (isBlock && !out.endsWith(String.fromCharCode(10))) out += String.fromCharCode(10);
+        }
+      }
+      Array.from(clone.childNodes).forEach(walk);
+      const nl = String.fromCharCode(10); while (out.includes(nl + nl + nl)) out = out.replace(nl + nl + nl, nl + nl); return out.trim();
+    }
+
+    function wireInlineCards(container) {
+      container.querySelectorAll(".zoomable-img").forEach(im => {
+        im.addEventListener("click", (ev) => {
+          ev.stopPropagation();
+          document.getElementById("lightboxImg").src = im.src;
+          document.getElementById("lightbox").classList.add("open");
+        });
+      });
+      container.querySelectorAll(".inline-del-btn").forEach(btn => {
+        btn.addEventListener("click", (ev) => {
+          ev.preventDefault();
+          ev.stopPropagation();
+          const card = btn.closest(".inline-img-card");
+          if (card) card.remove();
+          onRichEditorInput();
+        });
+      });
+    }
+
+    function loadIntoRichEditor(rawText, imgs) {
+      const ed = document.getElementById("richEditor");
+      if (!rawText || !rawText.trim()) {
+        ed.innerHTML = "";
+        return;
+      }
+      let html = renderChatGptMarkdown(rawText, imgs, true);
+      ed.innerHTML = html;
+      wireInlineCards(ed);
+    }
+
+    function onRichEditorInput() {
+      if (currentIdx < 0) return;
+      const qid = HAQS[currentIdx].id;
+      const val = serializeRichEditor();
+      const hasVal = val.trim().length > 0;
+      stateMap[qid] = {
+        text: val,
+        done: hasVal ? true : ((imgCountMap[qid] || 0) > 0),
+        updatedAt: Date.now()
+      };
+      saveLocal();
+      syncDoneBtn(qid);
+    }
+
     async function syncEditorMode() {
-      const ta = document.getElementById("answerInput");
+      const ed = document.getElementById("richEditor");
       const rv = document.getElementById("answerRead");
       const btn = document.getElementById("toggleModeBtn");
+      const val = serializeRichEditor().trim();
+      const imgs = (currentIdx >= 0) ? await getImages(HAQS[currentIdx].id) : [];
       if (isReadMode) {
-        ta.style.display = "none";
+        ed.style.display = "none";
+        document.getElementById("editImgBar").style.display = "none";
         rv.style.display = "block";
-        const val = ta.value.trim();
-        const imgs = (currentIdx >= 0) ? await getImages(HAQS[currentIdx].id) : [];
         if (val) {
-          rv.innerHTML = renderChatGptMarkdown(val, imgs);
+          rv.innerHTML = renderChatGptMarkdown(val, imgs, false);
           rv.classList.remove("empty");
-          rv.querySelectorAll(".zoomable-img").forEach(im => {
-            im.addEventListener("click", () => {
-              document.getElementById("lightboxImg").src = im.src;
-              document.getElementById("lightbox").classList.add("open");
-            });
-          });
+          wireInlineCards(rv);
         } else {
           rv.textContent = "No answer text added yet. Tap 'Edit Text' to write or paste from ChatGPT.";
           rv.classList.add("empty");
         }
         btn.textContent = "Edit Text";
       } else {
-        ta.style.display = "block";
+        ed.style.display = "block";
+        document.getElementById("editImgBar").style.display = "flex";
         rv.style.display = "none";
         btn.textContent = "Read Mode";
       }
@@ -1118,7 +3825,7 @@
       grid.innerHTML = imgs.map((src, i) => `
         <div class="img-card">
           <img src="${src}" alt="Attached visual">
-          <button type="button" class="img-insert-btn" data-i="${i}">Insert [[IMG:${i + 1}]]</button>
+          <button type="button" class="img-insert-btn" data-i="${i}">Insert in Text</button>
           <button type="button" class="img-del" data-i="${i}">&times;</button>
         </div>
       `).join("");
@@ -1130,17 +3837,17 @@
         });
       });
       grid.querySelectorAll(".img-insert-btn").forEach(btn => {
-        btn.addEventListener("click", (ev) => {
+        btn.addEventListener("click", async (ev) => {
           ev.stopPropagation();
-          const i = parseInt(btn.dataset.i, 10) + 1;
-          const ta = document.getElementById("answerInput");
-          const tag = String.fromCharCode(10) + `[[IMG:${i}]]` + String.fromCharCode(10);
-          const pos = ta.selectionStart || ta.value.length;
-          ta.value = ta.value.slice(0, pos) + tag + ta.value.slice(pos);
-          ta.dispatchEvent(new Event("input"));
-          isReadMode = false;
-          syncEditorMode();
-          showToast(`Inserted [[IMG:${i}]]`);
+          const i = parseInt(btn.dataset.i, 10);
+          const curImgs = (currentIdx >= 0) ? await getImages(HAQS[currentIdx].id) : [];
+          if (curImgs[i]) {
+            isReadMode = false;
+            await syncEditorMode();
+            insertImageCardIntoEditor(i + 1, curImgs[i]);
+            onRichEditorInput();
+            showToast("Image inserted in text!");
+          }
         });
       });
       grid.querySelectorAll(".img-del").forEach(btn => {
@@ -1288,9 +3995,10 @@
           if (currentIdx >= 0) {
             const q = HAQS[currentIdx];
             const st = (stateMap[q.id] && stateMap[q.id].text) ? stateMap[q.id].text : "";
-            if (document.activeElement !== document.getElementById("answerInput")) {
-              document.getElementById("answerInput").value = st;
-              syncEditorMode();
+            if (document.activeElement !== document.getElementById("richEditor")) {
+              const curImgs = await getImages(q.id);
+              loadIntoRichEditor(st, curImgs);
+              await syncEditorMode();
             }
             syncDoneBtn(q.id);
             await renderModalImages(q.id);
@@ -1314,11 +4022,9 @@
 
     document.querySelectorAll(".theme-btn").forEach(btn => {
       btn.addEventListener("click", () => {
-        const m = document.getElementById("readerModal");
-        m.classList.remove("theme-paper", "theme-chatgpt", "theme-sepia", "theme-mint");
-        m.classList.add(btn.dataset.theme);
-        document.querySelectorAll(".theme-btn").forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
+        const l2 = btn.dataset.theme;
+        const l1 = l2.replace("theme-", "l1-");
+        applyTheme(l1, l2);
       });
     });
 
@@ -1342,24 +4048,12 @@
       syncEditorMode();
     });
 
-    document.getElementById("answerInput").addEventListener("input", (ev) => {
-      if (currentIdx < 0) return;
-      const qid = HAQS[currentIdx].id;
-      const val = ev.target.value;
-      const hasVal = val.trim().length > 0;
-      stateMap[qid] = {
-        text: val,
-        done: hasVal ? true : ((imgCountMap[qid] || 0) > 0),
-        updatedAt: Date.now()
-      };
-      saveLocal();
-      syncDoneBtn(qid);
-    });
+    document.getElementById("richEditor").addEventListener("input", onRichEditorInput);
 
     document.getElementById("clearTextBtn").addEventListener("click", () => {
       if (currentIdx < 0) return;
       const qid = HAQS[currentIdx].id;
-      document.getElementById("answerInput").value = "";
+      document.getElementById("richEditor").innerHTML = "";
       stateMap[qid] = { text: "", done: (imgCountMap[qid] || 0) > 0, updatedAt: Date.now() };
       saveLocal();
       syncEditorMode();
@@ -1604,9 +4298,10 @@
             if (currentIdx >= 0) {
               const q = HAQS[currentIdx];
               const st = (stateMap[q.id] && stateMap[q.id].text) ? stateMap[q.id].text : "";
-              if (document.activeElement !== document.getElementById("answerInput")) {
-                document.getElementById("answerInput").value = st;
-                syncEditorMode();
+              if (document.activeElement !== document.getElementById("richEditor")) {
+                const curImgs = await getImages(q.id);
+                loadIntoRichEditor(st, curImgs);
+                await syncEditorMode();
               }
               syncDoneBtn(q.id);
               await renderModalImages(q.id);
@@ -1718,8 +4413,145 @@
       showToast("Reset to default photo");
     });
 
+    
+    const LS_THEME = "haq_ent_theme_v1";
+
+    function applyTheme(l1Cls, l2Cls) {
+      document.body.classList.remove("l1-paper", "l1-chatgpt", "l1-sepia", "l1-mint");
+      document.body.classList.add(l1Cls);
+      const m = document.getElementById("readerModal");
+      m.classList.remove("theme-paper", "theme-chatgpt", "theme-sepia", "theme-mint");
+      m.classList.add(l2Cls);
+      document.querySelectorAll(".l1-theme-btn").forEach(b => b.classList.toggle("active", b.dataset.l1theme === l1Cls));
+      document.querySelectorAll(".theme-btn").forEach(b => b.classList.toggle("active", b.dataset.theme === l2Cls));
+      try { localStorage.setItem(LS_THEME, JSON.stringify({ l1: l1Cls, l2: l2Cls })); } catch (e) {}
+    }
+
+    document.querySelectorAll(".l1-theme-btn").forEach(btn => {
+      btn.addEventListener("click", () => applyTheme(btn.dataset.l1theme, btn.dataset.l2theme));
+    });
+
+    function loadSavedTheme() {
+      try {
+        const raw = localStorage.getItem(LS_THEME);
+        if (raw) {
+          const t = JSON.parse(raw);
+          if (t && t.l1 && t.l2) applyTheme(t.l1, t.l2);
+          return;
+        }
+      } catch (e) {}
+      document.body.classList.add("l1-paper");
+    }
+
+    let savedRange = null;
+    document.getElementById("richEditor").addEventListener("mouseup", saveCaret);
+    document.getElementById("richEditor").addEventListener("keyup", saveCaret);
+    document.getElementById("richEditor").addEventListener("touchend", saveCaret);
+    function saveCaret() {
+      const sel = window.getSelection();
+      if (sel && sel.rangeCount > 0) {
+        const r = sel.getRangeAt(0);
+        if (document.getElementById("richEditor").contains(r.commonAncestorContainer)) {
+          savedRange = r.cloneRange();
+        }
+      }
+    }
+
+    function insertImageCardIntoEditor(imgIndex, dataUrl) {
+      const ed = document.getElementById("richEditor");
+      const card = document.createElement("div");
+      card.className = "inline-img-card";
+      card.setAttribute("contenteditable", "false");
+      card.setAttribute("data-img-idx", String(imgIndex));
+      card.innerHTML = `<img src="${dataUrl}" class="zoomable-img" alt="Diagram ${imgIndex}"><button type="button" class="inline-del-btn" data-img-idx="${imgIndex}">&times;</button>`;
+      const spacer = document.createElement("p");
+      spacer.innerHTML = "<br>";
+
+      const sel = window.getSelection();
+      let inserted = false;
+      if (savedRange && ed.contains(savedRange.commonAncestorContainer)) {
+        try {
+          savedRange.collapse(false);
+          savedRange.insertNode(spacer);
+          savedRange.insertNode(card);
+          inserted = true;
+        } catch (e) {}
+      }
+      if (!inserted) {
+        ed.appendChild(card);
+        ed.appendChild(spacer);
+      }
+      wireInlineCards(ed);
+    }
+
+    async function insertImagesAtCursor(files) {
+      if (currentIdx < 0 || !files || !files.length) return;
+      const qid = HAQS[currentIdx].id;
+      const list = await getImages(qid);
+      let added = 0;
+      for (const f of files) {
+        if (f.type && f.type.startsWith("image/")) {
+          const dataUrl = await compressImageFile(f);
+          list.push(dataUrl);
+          insertImageCardIntoEditor(list.length, dataUrl);
+          added++;
+        }
+      }
+      if (!added) return;
+      await setImages(qid, list);
+      onRichEditorInput();
+      await renderModalImages(qid);
+      renderSheet();
+      showToast("Image placed inline!");
+    }
+
+    document.getElementById("inlineInsertPhotoBtn").addEventListener("click", () => {
+      const inp = document.createElement("input");
+      inp.type = "file";
+      inp.accept = "image/*";
+      inp.multiple = true;
+      inp.addEventListener("change", (ev) => insertImagesAtCursor(ev.target.files));
+      inp.click();
+    });
+
+    document.getElementById("inlinePasteImgBtn").addEventListener("click", async () => {
+      try {
+        if (!navigator.clipboard || !navigator.clipboard.read) {
+          showToast("Tap inside text box & paste image");
+          return;
+        }
+        const ciList = await navigator.clipboard.read();
+        const files = [];
+        for (const ci of ciList) {
+          for (const t of ci.types) {
+            if (t.startsWith("image/")) files.push(await ci.getType(t));
+          }
+        }
+        if (files.length) await insertImagesAtCursor(files);
+        else showToast("No image in clipboard");
+      } catch (e) {
+        showToast("Tap inside text box & paste image");
+      }
+    });
+
+    document.getElementById("richEditor").addEventListener("paste", async (ev) => {
+      const items = (ev.clipboardData || {}).items || [];
+      const imgFiles = [];
+      for (const it of items) {
+        if (it.type && it.type.startsWith("image/")) {
+          const f = it.getAsFile();
+          if (f) imgFiles.push(f);
+        }
+      }
+      if (imgFiles.length) {
+        ev.preventDefault();
+        await insertImagesAtCursor(imgFiles);
+      }
+    });
+
     // Init
     loadLocal();
+    loadSavedTheme();
     loadCompanionPhoto();
     initFirebase();
     initDB().then(async () => {
@@ -1736,5 +4568,5 @@
       if (!document.hidden && cloudUrl) pullFromCloud(false);
     });
   </script>
-</body>
-</html>
+
+<iframe ng-non-bindable="" frameborder="0" hspace="0" marginheight="0" marginwidth="0" scrolling="no" tabindex="-1" vspace="0" width="100%" aria-hidden="true" id="I0_1796623677450" name="I0_1796623677450" src="https://haq-html-project-687e4.firebaseapp.com/__/auth/iframe?apiKey=AIzaSyBdhrePjZtuckphkytAp5rQvOOnj735cBo&amp;appName=%5BDEFAULT%5D&amp;v=10.14.1&amp;eid=p&amp;usegapi=1&amp;jsh=m%3B%2F_%2Fscs%2Fabc-static%2F_%2Fjs%2Fk%3Dgapi.lb.en.smUXTMp7CeY.O%2Fd%3D1%2Frs%3DAHpOoo_-UMASGI-dbLvJPxfO6N46l3l46A%2Fm%3D__features__#id=I0_1796623677450&amp;_gfid=I0_1796623677450&amp;parent=blob%3A%2F%2F&amp;pfname=&amp;rpctoken=48311030" style="position: absolute; top: -100px; width: 1px; height: 1px;"></iframe></body></html>```
